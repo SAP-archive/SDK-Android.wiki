@@ -20,23 +20,3 @@ dependencies {
 }
 
 You can now use the SDK in your code.
-
-#### Usage
-
-Using the entire SDK:
-```
-var recastai = require('recastai')
-
-var client = new recastai('YOUR_TOKEN')
-```
-
-Extracting one single API:
-```
-var recastai = require('recastai')
-
-var converse = new recastai.converse('YOUR_TOKEN')
-```
-
-## More
-
-You can view the whole API reference at [man.recast.ai](https://man.recast.ai).
