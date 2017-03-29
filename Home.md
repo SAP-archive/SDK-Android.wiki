@@ -1,6 +1,6 @@
-# Recast.AI - SDK Node.js
+# Recast.AI - SDK Android
 
-Recast.AI official SDK in Node.js
+Recast.AI official SDK in Android
 
 ## Synospis
 
@@ -11,43 +11,30 @@ This module is a wrapper around the [Recast.AI](https://recast.ai) API, and allo
 
 ## Installation
 
-Install the package using npm, as shown below:
-```bash
-npm install --save recastai
-```
+Just update your build.gradle files:
+
+In your module:
+```gradle
+dependencies {
+		compile 'ai.recast.sdk_android:sdk-android:3.0.0'
+}
 
 You can now use the SDK in your code.
 
-#### ES5
+#### Usage
 
 Using the entire SDK:
-```js
+```
 var recastai = require('recastai')
 
 var client = new recastai('YOUR_TOKEN')
 ```
 
 Extracting one single API:
-```js
+```
 var recastai = require('recastai')
 
 var converse = new recastai.converse('YOUR_TOKEN')
-```
-
-#### ES6
-
-Using the entire SDK:
-```js
-import recastai from 'recastai'
-
-const client = new recastai('YOUR_TOKEN')
-```
-
-Extracting one single API:
-```js
-import { converse } from 'recastai'
-
-const converse = new connect('YOUR_TOKEN')
 ```
 
 ## More
