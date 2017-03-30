@@ -21,9 +21,9 @@ Request request = client.request;
 Response resp;
 
 try {
-		resp = request.analyseText(YOUR_TEXT);
+  resp = request.analyseText(YOUR_TEXT);
 } catch (RecastException e) {
-		// error
+  // error
 }
 ```
 
@@ -40,9 +40,9 @@ Request request = client.request;
 Response resp;
 
 try {
-		resp = request.analyseFile(YOUR_FILE);
+  resp = request.analyseFile(YOUR_FILE);
 } catch (RecastException e) {
-		// error
+  // error
 }
 ```
 
