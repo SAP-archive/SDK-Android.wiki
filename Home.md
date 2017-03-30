@@ -25,3 +25,7 @@ You can now use the SDK in your code.
 ```java
 Client client = new Client(YOUR_TOKEN);
 ```
+
+## More
+
+You can view the whole API reference at [man.recast.ai](https://man.recast.ai).
