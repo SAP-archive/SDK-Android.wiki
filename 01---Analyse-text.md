@@ -4,17 +4,9 @@ You can jump at the end of this page if you're looking for more details on the *
 
 ## Usage
 ```java
-import ai.recast.sdk_android.Client;
-import ai.recast.sdk_android.Response;
-
 Client client = new Client(YOUR_TOKEN);
+Request request = client.request;
 Response resp;
-
-try {
-		resp = client.textRequest(YOUR_TEXT);
-} catch (RecastException e) {
-		// error
-}
 ```
 
 ### Text analysis
@@ -23,6 +15,17 @@ Use the *analyseText* method of the client, and after a call to our API, we retu
 
 *Please note that the length of the text is limited to 512 chars by call.*
 
+```java
+Client client = new Client(YOUR_TOKEN);
+Request request = client.request;
+Response resp;
+
+try {
+		resp = request.analyseText(YOUR_TEXT);
+} catch (RecastException e) {
+		// error
+}
+```
 
 
 ### Audio analysis
@@ -31,7 +34,17 @@ Use the *analyseFile* method of the client, and after a call to our API, we retu
 
 *Please note that the length of the audio is limited to 10 seconds by call.*
 
+```java
+Client client = new Client(YOUR_TOKEN);
+Request request = client.request;
+Response resp;
 
+try {
+		resp = request.analyseFile(YOUR_FILE);
+} catch (RecastException e) {
+		// error
+}
+```
 
 # Response
 
