@@ -22,6 +22,6 @@ dependencies {
 
 You can now use the SDK in your code.
 
-'''
+```java
 Client client = new Client(YOUR_TOKEN);
-'''
+```
