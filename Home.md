@@ -18,5 +18,10 @@ In your module:
 dependencies {
 		compile 'ai.recast.sdk_android:sdk-android:3.0.0'
 }
+```
 
 You can now use the SDK in your code.
+
+'''java
+Client client = new Client(YOUR_TOKEN);
+'''
