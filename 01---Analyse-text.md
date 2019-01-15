@@ -1,4 +1,4 @@
-You can use the [Recast.AI](http://recast.ai) API to analyse your text or your audio file, and extract useful information from it.
+You can use the [SAP Conversational AI](http://cai.tool.sap) API to analyse your text or your audio file, and extract useful information from it.
 
 You can jump at the end of this page if you're looking for more details on the **Response** returned by the calls to *analyseText* and *analyseFile* methods.
 
@@ -22,7 +22,7 @@ Response resp;
 
 try {
   resp = request.analyseText(YOUR_TEXT);
-} catch (RecastException e) {
+} catch (SapcaiException e) {
   // error
 }
 ```
@@ -41,7 +41,7 @@ Response resp;
 
 try {
   resp = request.analyseFile(YOUR_FILE);
-} catch (RecastException e) {
+} catch (SapcaiException e) {
   // error
 }
 ```
@@ -63,7 +63,7 @@ An instance of the Response class provides each of the following attributes:
 | act         | String: the act of the processed sentence           |
 | type        | String: the type of the processed sentence          |
 | sentiment   | String: the sentiment of the processed sentence     |
-| entities    | Array[[Entity](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Entity)]: the array of entities                |
+| entities    | Array[[Entity](https://github.com/SAPConversationalAI/SDK-NodeJS/wiki/Class-Entity)]: the array of entities                |
 | language    | String: the language of the input                   |
 | processing_language | String: the language used to process the input |
 | version     | String: the version of the json                     |
