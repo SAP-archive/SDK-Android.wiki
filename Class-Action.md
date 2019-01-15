@@ -11,7 +11,7 @@ Each of the following methods corresponds to a Entity attribute
 | reply       | String: the reply for this action                             |
 
 In addition to those methods, more attributes are generated depending of the nature of the entity.
-The full list can be found there: [man.recast.ai](https://man.recast.ai/#list-of-entities)
+The full list can be found there: [cai.tool.sap/docs](https://cai.tool.sap/docs/#list-of-entities)
 
 ```
 // With the textConverse method
