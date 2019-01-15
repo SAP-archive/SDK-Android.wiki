@@ -1,6 +1,6 @@
 # Instantiation
 
-A Response is generated after a call to either textRequest or fileRequest [Client](https://github.com/RecastAI/SDK-Android/wiki/Class-Client) methods.
+A Response is generated after a call to either textRequest or fileRequest [Client](https://github.com/SAPConversationalAI/SDK-Android/wiki/Class-Client) methods.
 
 # Attributes
 
@@ -15,7 +15,7 @@ An instance of the Response class provides each of the following attributes:
 | act         | String: the act of the processed sentence           |
 | type        | String: the type of the processed sentence          |
 | sentiment   | String: the sentiment of the processed sentence     |
-| entities    | Array[[Entity](https://github.com/RecastAI/SDK-NodeJS/wiki/Class-Entity)]: the array of entities                |
+| entities    | Array[[Entity](https://github.com/SAPConversationalAI/SDK-NodeJS/wiki/Class-Entity)]: the array of entities                |
 | language    | String: the language of the input                   |
 | version     | String: the version of the json                     |
 | timestamp   | String: the timestamp at the end of the processing  |
