@@ -12,7 +12,7 @@ An instance of the Client class provides each of the following attributes:
 
 | Attributes    | Type                                                              |
 | -----------   | :-----------------------------------------------------------------|
-| token         | String: the request token from the Recast.AI platform             |
+| token         | String: the request token from the SAP Conversational AI platform             |
 | language      | String: the default language used to make the requests to the API |
 
 # Methods
