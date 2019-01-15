@@ -1,13 +1,13 @@
-# Recast.AI - SDK Android
+# SAP Conversational AI - SDK Android
 
-Recast.AI official SDK in Android
+SAP Conversational AI official SDK in Android
 
 ## Synospis
 
-This module is a wrapper around the [Recast.AI](https://recast.ai) API, and allows you to:
-* [Analyse your text](https://github.com/RecastAI/SDK-NodeJS/wiki/Analyse-text)
-* [Manage your conversation](https://github.com/RecastAI/SDK-NodeJS/wiki/Build-your-bot)
-* [Receive and send messages](https://github.com/RecastAI/SDK-NodeJS/wiki/Build-your-bot)
+This module is a wrapper around the [SAP Conversational AI](https://cai.tool.sap) API, and allows you to:
+* [Analyse your text](https://github.com/SAPConversationalAI/SDK-NodeJS/wiki/Analyse-text)
+* [Manage your conversation](https://github.com/SAPConversationalAI/SDK-NodeJS/wiki/Build-your-bot)
+* [Receive and send messages](https://github.com/SAPConversationalAI/SDK-NodeJS/wiki/Build-your-bot)
 
 ## Installation
 
@@ -16,7 +16,7 @@ Just update your build.gradle files:
 In your module:
 ```gradle
 dependencies {
-  compile 'ai.recast.sdk_android:sdk-android:4.0.0'
+  compile 'ai.sapcai.sdk_android:sdk-android:4.0.0'
 }
 ```
 
@@ -28,4 +28,4 @@ Client client = new Client(YOUR_TOKEN);
 
 ## More
 
-You can view the whole API reference at [man.recast.ai](https://man.recast.ai).
+You can view the whole API reference at [cai.tool.sap/docs/api-reference](https://cai.tool.sap/docs/api-reference).
