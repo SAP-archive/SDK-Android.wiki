@@ -1,6 +1,6 @@
-You can use the [Recast.AI](https://recast.ai) API to bring your bot to life !
+You can use the [SAP Conversational AI](https://cai.tool.sap) API to bring your bot to life !
 
-Once you have created your bot on the [platform](https://recast.ai) and built your conversation flow in the **Build** tab of your bot's page, you can use this SDK to make it interact with the world.
+Once you have created your bot on the [platform](https://cai.tool.sap) and built your conversation flow in the **Build** tab of your bot's page, you can use this SDK to make it interact with the world.
 
 You can jump at the end of this page if you're looking for more detail on the **Conversation** returned by a call to the *converseText* method.
 
